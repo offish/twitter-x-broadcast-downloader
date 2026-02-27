@@ -1,1 +1,3 @@
-selenium
+requests
+python-dotenv
+yt-dlp
